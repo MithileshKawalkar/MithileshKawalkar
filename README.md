@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m @MithileshKawalkar<br>👀 Interested in AI and Full-Stack Java development<br>👨🏻‍💻 I’m currently working as an Application Developer at NPCI.<br>🌱 Completed my B.Tech in Information technology at VJTI, Mumbai.<br>💞️ Looking to collaborate on AI, Agentic or Blockchain Development projects.<br>📫 How to reach me- LinkedIn: www.linkedin.com/in/mithilesh-kawalkar
+👋 Hi, I’m @MithileshKawalkar<br>👀 Interested in AI and Full-Stack Java development<br>👨🏻‍💻 I’m currently working as a Senior Associate Application Developer at NPCI.<br>🌱 Completed my B.Tech in Information technology at VJTI, Mumbai.<br>💞️ Looking to collaborate on AI, Agentic or Blockchain Development projects.<br>📫 How to reach me- LinkedIn: www.linkedin.com/in/mithilesh-kawalkar
 
 
 ## 🌐 Socials:
